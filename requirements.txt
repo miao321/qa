@@ -1,0 +1,7 @@
+akshare>=1.10.0
+mplfinance>=0.12.0
+pandas>=1.5.0
+matplotlib>=3.5.0
+streamlit>=1.28.0
+plotly>=5.15.0
+pytdx>=1.72
